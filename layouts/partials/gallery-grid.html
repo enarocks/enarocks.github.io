@@ -2,9 +2,10 @@
 {{ range .paramposts.ByPublishDate.Reverse }}
 <div>
     <div style="display:flex; gap:1em; justify-content: space-between; padding: 0px">
-    <h4 style="margin-top:0px;margin-bottom:0px;"> <a href="{{ .RelPermalink  }}">{{ .Title }}</a> </h4>
-    <p style="margin-top:0px; margin-bottom:0px;">{{ time.Format "2006-01-02" .PublishDate }}</p>        </div>
-    <a href="{{ .RelPermalink  }}">
+        <h4 style="margin-top:0px;margin-bottom:0px;"> <a href="{{ .RelPermalink  }}">{{ .Title }}</a> </h4>
+        <p style="margin-top:0px; margin-bottom:0px;">{{ time.Format "2006-01-02" .PublishDate }}</p>
+    </div>
+    <a href="{{ .RelPermalink  }}" style="display:flex; justify-content:center; align-items: center;">
         <img src="{{ .Params.icon }}" class="galleryThumbnail">
     </a>
 </div>

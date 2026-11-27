@@ -3,7 +3,7 @@ startdate='2024-12-12'
 date = '2024-12-14'
 title = 'School House Hat'
 tags = ["gallery", "knitting"]
-icon = "/gallery/schoolhousehat.jpg"
+icon = "/gallery/knitting/schoolhousehat.jpg"
 +++
 
 ### Pattern
@@ -15,3 +15,6 @@ icon = "/gallery/schoolhousehat.jpg"
   * 1 skein
   * Colourway: 6181 Black Cherry
 * 5.5mm & 6.5mm needles
+
+### Notes
+I don't wear it much oops

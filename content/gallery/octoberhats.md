@@ -3,7 +3,7 @@ startdate = '2023-11-01'
 date = '2023-12-13'
 title = 'October Hats'
 tags = ["gallery", "knitting"]
-icon = "/gallery/octoberhats.jpeg"
+icon = "/gallery/knitting/octoberhats.jpeg"
 +++
 
 ### Pattern
@@ -14,3 +14,6 @@ icon = "/gallery/octoberhats.jpeg"
   * 124m, 100g per skein, bulky weight, 50% acrylic 40% wool 10% nylon
   * Colourways: 6181 Black Cherry and 6177 Douglas Fir (one per hat)
 * 5mm & 6mm needles
+
+### Notes
+Christmas gifts

@@ -3,7 +3,7 @@ startdate='2024-12-13'
 date = '2024-12-20'
 title = 'Coral hat'
 tags = ["gallery", "knitting"]
-icon = "/gallery/septemberhat.jpg"
+icon = "/gallery/knitting/septemberhat.jpg"
 +++
 
 ### Pattern
@@ -15,6 +15,6 @@ icon = "/gallery/septemberhat.jpg"
   * 1 skein
 * 4mm & 4.5mm needles
 
-### Bonus
+### Notes
 I made Riki a collar with the rib pattern in the leftover yarn!
-{{< figure src="/gallery/septemberiki.jpg" width="75%" class="centre" >}}
+{{< figure src="/gallery/knitting/septemberiki.jpg" width="50%" class="centre" >}}

@@ -3,7 +3,7 @@ startdate = '2024-12-01'
 date = '2024-12-07'
 title = 'Blue Speckled Hat'
 tags = ["gallery", "knitting"]
-icon = "/gallery/bluespeckledhat.jpg"
+icon = "/gallery/knitting/bluespeckledhat.jpg"
 +++
 
 ### Pattern
@@ -16,4 +16,5 @@ The [March Hat](https://www.ravelry.com/patterns/library/march-hat-2) by Meghan 
   * Colorway: 1006
 * 4mm & 4.5mm needles
 
+### Notes
 Maybe not the best choice since the pattern is hard to see, but the gift recipient liked it.

@@ -10,3 +10,7 @@ draft = true
 ### Pattern
 
 ### Materials
+
+### Notes
+
+{{< figure src="/gallery/" width="50%" class="centre" >}}
