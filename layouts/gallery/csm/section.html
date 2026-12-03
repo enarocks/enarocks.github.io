@@ -1,4 +1,11 @@
 {{ define "main" }}
-	{{ .Content }}
 	{{ partial "filtered-gallery.html" (dict "context " . "paramtype" "csm") }}
+
+	<div>
+	<p>
+	A CSM is a circular sock machine. Mine is 3d-printed that I built using <a href="https://www.thingiverse.com/thing:4695746">MrRoboto19's design</a>. I plan on making a more in-depth post about it here eventually.
+	</p>
+	<p> This section is under construction and has no entries yet (soon)! </p>
+	</div>
+	{{ .Content }}
 {{ end }}

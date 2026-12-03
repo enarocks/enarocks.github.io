@@ -12,7 +12,7 @@ icon = "/gallery/spinning/strawberryfinch4.jpeg"
 {{< figure src="/gallery/spinning/strawberryfinch1.jpg" width="50%" class="centre" >}}
 
 ### Result
-* 438m/100g of yarn, what I would call a fingering to a support
+* 438 m/100 g of yarn, what I would call a fingering to a support
 * Used to make a [Musselburgh hat](/gallery/strawberryfinchhat)
 
 ### Notes

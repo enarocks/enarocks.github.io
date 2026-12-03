@@ -11,10 +11,10 @@ icon = "/gallery/knitting/schoolhousehat.jpg"
 
 ### Materials
 * Berroco Vintage Chunky
-  * 124m, 100g per skein, bulky weight, 50% acrylic 40% wool 10% nylon
+  * 124 m per 100 g, bulky, 50% acrylic 40% wool 10% nylon
   * 1 skein
   * Colourway: 6181 Black Cherry
-* 5.5mm & 6.5mm needles
+* 5.5 mm & 6.5 mm needles
 
 ### Notes
 I don't wear it much oops

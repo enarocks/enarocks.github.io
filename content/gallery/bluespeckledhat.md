@@ -11,10 +11,10 @@ The [March Hat](https://www.ravelry.com/patterns/library/march-hat-2) by Meghan 
 
 ### Materials
 * Cascade Yarns 220 Superwash
-  * 201m, 100g per skein, worseted weight, 100% superwash merino
+  * 201 m per 100 g, worseted, 100% superwash merino
   * 1 skein
   * Colorway: 1006
-* 4mm & 4.5mm needles
+* 4 mm & 4.5 mm needles
 
 ### Notes
 Maybe not the best choice since the pattern is hard to see, but the gift recipient liked it.

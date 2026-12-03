@@ -11,9 +11,9 @@ icon = "/gallery/knitting/octoberhats.jpeg"
 
 ### Materials
 * Berroco Vintage Chunky
-  * 124m, 100g per skein, bulky weight, 50% acrylic 40% wool 10% nylon
+  * 124 m, 100 g per skein, bulky weight, 50% acrylic 40% wool 10% nylon
   * Colourways: 6181 Black Cherry and 6177 Douglas Fir (one per hat)
-* 5mm & 6mm needles
+* 5 mm & 6 mm needles
 
 ### Notes
 Christmas gifts

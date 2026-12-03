@@ -3,15 +3,16 @@ startdate='2026-02-01'
 date = '2026-05-27'
 title = 'Strawberry Finch Hat'
 tags = ["gallery", "knitting"]
-icon = "/gallery/knitting/strawberryfinchhat.JPG"
+icon = "/gallery/knitting/strawberryfinchhat0.JPG"
 +++
 
 ### Pattern
 * [Musselburgh](https://www.ravelry.com/patterns/library/musselburgh) by Ysolda Teague
+  * Adult Large
 
 ### Materials
 * My [first 100g of [handspun](/gallery/strawberryfinch)
-* 3mm needles
+* 3 mm needles (30 stitches and 43 rows = 10 cm)
 
 ### Notes
 Musselburgh is a gauge-less pattern where you start the crown of a hat, take a pause to block, and then measure your gauge to determine the pattern. This was the perfect project for handspun, especially early handspun, and I really recommend it to anyone who is learning to spin.

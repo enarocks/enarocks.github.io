@@ -11,9 +11,9 @@ icon = "/gallery/knitting/septemberhat.jpg"
  
 ### Materials
 * Berroco Vintage
-  * 199m 100g per skein, worseted, 52% acrylic 40% wool 8% nylon
+  * 199 m per 100 g, worseted, 52% acrylic 40% wool 8% nylon
   * 1 skein
-* 4mm & 4.5mm needles
+* 4 mm & 4.5 mm needles
 
 ### Notes
 I made Riki a collar with the rib pattern in the leftover yarn!
